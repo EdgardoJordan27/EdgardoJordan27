@@ -17,7 +17,7 @@ React, Vite, Tailwind CSS y Supabase. Puedo mostrarla en una llamada.
 | Proyecto | Qué es | Tecnologías |
 | --- | --- | --- |
 | [TechStore](https://github.com/EdgardoJordan27/TechStore) | Tienda con catálogo, usuarios y reportes en PDF y Excel | ASP.NET Core MVC, EF Core, SQL Server, xUnit |
-| [Biblioteca](https://github.com/EdgardoJordan27/Biblioteca_DF) | Gestión de libros, autores y categorías con permisos por rol | ASP.NET Core MVC, Identity, SQL Server, xUnit |
+| [Biblioteca](https://github.com/EdgardoJordan27/Biblioteca_DF) | Catálogo de libros con roles, portadas y reportes en PDF y Excel | ASP.NET Core MVC, Identity, SQL Server, xUnit |
 | [AireApi](https://github.com/EdgardoJordan27/AireApi) | API para sensores de calidad del aire, con lecturas y alertas | .NET, MySQL, JWT, Clean Architecture |
 | [SuperStock SV](https://github.com/EdgardoJordan27/SuperStock_SV_v2) | API de inventario y ventas para supermercados | .NET, Cassandra, JWT, Clean Architecture |
 
